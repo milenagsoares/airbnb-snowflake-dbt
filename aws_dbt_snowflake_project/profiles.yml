@@ -1,0 +1,13 @@
+aws_dbt_snowflake_project: # nome do seu projeto dbt (deve bater com o "profile" no dbt_project.yml)
+  outputs:
+    dev:
+      type: snowflake
+      account: IAOCNDY-FI83942
+      user: MIRELAGSOARES
+      password: "250201MilenaSoares"
+      role: ACCOUNTADMIN
+      database: AIRBNB
+      warehouse: COMPUTE_WH  
+      schema: dbt_schema
+      threads: 1
+  target: dev
